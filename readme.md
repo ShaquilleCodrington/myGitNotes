@@ -23,3 +23,8 @@ git commit -m '<msg here>'
 
 
 git checkout -b <branchName>
+git checkout <branchname>
+
+git branch
+
+gitmerge <branchname>
